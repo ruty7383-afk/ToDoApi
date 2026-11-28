@@ -131,3 +131,4 @@ C:\Users\USER\Music\רותי תכנות שעורי בית שנה ב\h.w\פרקט
 C:\Users\USER\Music\רותי תכנות שעורי בית שנה ב\h.w\פרקטיקוד\3פרקטיקוד\TodoApi\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
 C:\Users\USER\Music\רותי תכנות שעורי בית שנה ב\h.w\פרקטיקוד\3פרקטיקוד\TodoApi\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
 C:\Users\USER\Music\רותי תכנות שעורי בית שנה ב\h.w\פרקטיקוד\3פרקטיקוד\TodoApi\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\USER\Music\רותי תכנות שעורי בית שנה ב\h.w\פרקטיקוד\3פרקטיקוד\TodoApi\obj\Debug\net9.0\TodoApi.sourcelink.json
